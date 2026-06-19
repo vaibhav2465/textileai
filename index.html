@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TextileAI - Create Textile Patterns with AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">Textile<span>AI</span></div>
+    <nav>
+      <a href="#generator">Generate</a>
+      <a href="#preview">Preview</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="badge">Free Demo Version</p>
+      <h1>Create Textile Patterns with AI</h1>
+      <p>
+        Generate fabric print ideas, upload your own pattern, preview seamless repeat,
+        and download a sample design preview.
+      </p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#generator">Start Designing</a>
+        <a class="btn secondary" href="#preview">Upload Pattern</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="pattern-demo"></div>
+      <p>Seamless repeat preview for textile printing ideas</p>
+    </div>
+  </section>
+
+  <main>
+    <section id="generator" class="panel">
+      <div class="section-title">
+        <p>Step 1</p>
+        <h2>Write Your Textile Design Prompt</h2>
+      </div>
+      <textarea id="promptBox" placeholder="Example: Seamless Indian floral block print, blue and white, cotton fabric, clean repeat"></textarea>
+      <button class="btn primary" id="demoGenerateBtn">Generate Demo Idea</button>
+      <div id="promptResult" class="result-box">
+        Your design idea will appear here.
+      </div>
+    </section>
+
+    <section id="preview" class="panel two-column">
+      <div>
+        <div class="section-title">
+          <p>Step 2</p>
+          <h2>Upload Pattern Image</h2>
+        </div>
+        <p class="muted">
+          Upload any fabric pattern, motif, sketch, or AI-generated image. The website will show how it looks in repeat.
+        </p>
+        <input type="file" id="imageUpload" accept="image/*" />
+        <div class="controls">
+          <label>
+            Tile Size
+            <input type="range" id="tileSize" min="80" max="260" value="150" />
+          </label>
+        </div>
+        <button class="btn secondary" id="downloadBtn">Download Preview</button>
+      </div>
+
+      <div>
+        <h3>Repeat Preview</h3>
+        <div id="repeatPreview" class="repeat-preview">
+          <span>Upload image to see repeat preview</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="panel">
+      <div class="section-title">
+        <p>Samples</p>
+        <h2>TextileAI Design Ideas</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="sample sample-one"></div>
+        <div class="sample sample-two"></div>
+        <div class="sample sample-three"></div>
+        <div class="sample sample-four"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-panel">
+      <h2>Want Custom Textile Designs?</h2>
+      <p>Contact us for fabric print ideas, repeat pattern demos, and textile design support.</p>
+      <a class="btn whatsapp" id="whatsappBtn" href="#" target="_blank">Contact on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TextileAI. Demo website for AI textile pattern preview.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
